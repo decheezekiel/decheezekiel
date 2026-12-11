@@ -1,16 +1,22 @@
 ## Hi there 👋
 
 <!--
-**decheezekiel/decheezekiel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**decheezekiel/decheezekiel**
+David Deche Mwatsuma
+Biotechnology Student | Aspiring Researcher | Science Enthusiast
+Welcome to my GitHub profile!
+I am a Biotechnology student at Jomo Kenyatta University of Agriculture and Technology (JKUAT), passionate about biological sciences, scientific research, microbiology, molecular biology and biotechnology innovations.
+🌐 Connect With Me
+Let's connect, collaborate and share ideas!
+￼ ￼ ￼ ￼ ￼ ￼ 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📞 Contact Information
+Email: daviddeche2738@gmail.com
+WhatsApp: 0702466991
+Location: Nairobi , Kenya 
+🔬 Areas of Interest
+Microbiology and Immunology
+Molecular Biology
+Antimicrobial Resistance (AMR)
+Genetic Engineering
+Biotechnology Research
