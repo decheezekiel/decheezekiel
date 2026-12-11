@@ -10,7 +10,7 @@ Let's connect, collaborate and share ideas!
 ￼ ￼ ￼ ￼ ￼ ￼ 
 
 📞 Contact Information
-Email: daviddeche2738mail.com
+Email: daviddeche2738@gmail.com
 WhatsApp: 0702466991
 LinkedIn: https//www.linkedin.com/in/david-mwatsuma-2a5307292
 Location: Nairobi , Kenya 
