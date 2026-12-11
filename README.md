@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **decheezekiel/decheezekiel**
 David Deche Mwatsuma
 Biotechnology Student | Aspiring Researcher | Science Enthusiast
