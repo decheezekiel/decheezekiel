@@ -10,9 +10,9 @@ Let's connect, collaborate and share ideas!
 ￼ ￼ ￼ ￼ ￼ ￼ 
 
 📞 Contact Information
-Email: daviddeche2738@gmail.com
+Email: daviddeche2738mail.com
 WhatsApp: 0702466991
-LinkedIn: https//www LinkedIn com/in/davidmwatsuma-2a5307292
+LinkedIn: https//www.linkedin.com/in/david-mwatsuma-2a5307292
 Location: Nairobi , Kenya 
 🔬 Areas of Interest
 Microbiology and Immunology
